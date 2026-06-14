@@ -1,0 +1,1 @@
+Developed a Simon Says memory game using HTML, CSS, and JavaScript. Implemented sequence generation, user input validation, score tracking, and interactive visual effects to create an engaging and responsive gaming experience.
